@@ -1,0 +1,1113 @@
+{
+  "generatedAt": "2026-12-07T16:45:11.104Z",
+  "total": 78,
+  "options": {
+    "doAvatar": true,
+    "doPortrait": true,
+    "targetW": 720,
+    "qAvatar": 0.86,
+    "qPortrait": 0.84
+  },
+  "counts": {
+    "avatar": 78,
+    "portrait": 78
+  },
+  "sizes": {
+    "avatar": 911768,
+    "portrait": 4765448
+  },
+  "characters": [
+    {
+      "id": "003",
+      "name": "工藤新一",
+      "tier": "1A",
+      "avatar": "avatar/003.webp",
+      "portrait": "portrait/003.webp",
+      "crop": {
+        "x": 148,
+        "y": 0,
+        "size": 500,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "004",
+      "name": "宫野志保",
+      "tier": "1A",
+      "avatar": "avatar/004.webp",
+      "portrait": "portrait/004.webp",
+      "crop": {
+        "x": 199,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "005",
+      "name": "灰原哀",
+      "tier": "1A",
+      "avatar": "avatar/005.webp",
+      "portrait": "portrait/005.webp",
+      "crop": {
+        "x": 88,
+        "y": 0,
+        "size": 646,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "007",
+      "name": "江户川柯南",
+      "tier": "1A",
+      "avatar": "avatar/007.webp",
+      "portrait": "portrait/007.webp",
+      "crop": {
+        "x": 51,
+        "y": 0,
+        "size": 736,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "008",
+      "name": "毛利兰",
+      "tier": "1A",
+      "avatar": "avatar/008.webp",
+      "portrait": "portrait/008.webp",
+      "crop": {
+        "x": 171,
+        "y": 0,
+        "size": 541,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "009",
+      "name": "毛利小五郎",
+      "tier": "1A",
+      "avatar": "avatar/009.webp",
+      "portrait": "portrait/009.webp",
+      "crop": {
+        "x": 201,
+        "y": 5,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "013",
+      "name": "安室透",
+      "tier": "1A",
+      "avatar": "avatar/013.webp",
+      "portrait": "portrait/013.webp",
+      "crop": {
+        "x": 190,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "014",
+      "name": "贝尔摩德",
+      "tier": "1A",
+      "avatar": "avatar/014.webp",
+      "portrait": "portrait/014.webp",
+      "crop": {
+        "x": 184,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "019",
+      "name": "宫野明美",
+      "tier": "1A",
+      "avatar": "avatar/019.webp",
+      "portrait": "portrait/019.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "033",
+      "name": "赤井秀一",
+      "tier": "1A",
+      "avatar": "avatar/033.webp",
+      "portrait": "portrait/033.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "034",
+      "name": "冲矢昴",
+      "tier": "1A",
+      "avatar": "avatar/034.webp",
+      "portrait": "portrait/034.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "074",
+      "name": "佐藤美和子",
+      "tier": "1A",
+      "avatar": "avatar/074.webp",
+      "portrait": "portrait/074.webp",
+      "crop": {
+        "x": 167,
+        "y": 0,
+        "size": 524,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "088",
+      "name": "怪盗基德",
+      "tier": "1A",
+      "avatar": "avatar/088.webp",
+      "portrait": "portrait/088.webp",
+      "crop": {
+        "x": 112,
+        "y": 0,
+        "size": 652,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "091",
+      "name": "黑羽快斗",
+      "tier": "1A",
+      "avatar": "avatar/091.webp",
+      "portrait": "portrait/091.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "006",
+      "name": "吉田步美",
+      "tier": "1B",
+      "avatar": "avatar/006.webp",
+      "portrait": "portrait/006.webp",
+      "crop": {
+        "x": 86,
+        "y": 0,
+        "size": 646,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "032",
+      "name": "本堂瑛祐",
+      "tier": "1B",
+      "avatar": "avatar/032.webp",
+      "portrait": "portrait/032.webp",
+      "crop": {
+        "x": 160,
+        "y": 15,
+        "size": 552,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "037",
+      "name": "水无怜奈",
+      "tier": "1B",
+      "avatar": "avatar/037.webp",
+      "portrait": "portrait/037.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "043",
+      "name": "大和敢助",
+      "tier": "1B",
+      "avatar": "avatar/043.webp",
+      "portrait": "portrait/043.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "044",
+      "name": "高木涉",
+      "tier": "1B",
+      "avatar": "avatar/044.webp",
+      "portrait": "portrait/044.webp",
+      "crop": {
+        "x": 171,
+        "y": 20,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "047",
+      "name": "宫本由美",
+      "tier": "1B",
+      "avatar": "avatar/047.webp",
+      "portrait": "portrait/047.webp",
+      "crop": {
+        "x": 147,
+        "y": 0,
+        "size": 565,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "060",
+      "name": "上原由衣",
+      "tier": "1B",
+      "avatar": "avatar/060.webp",
+      "portrait": "portrait/060.webp",
+      "crop": {
+        "x": 138,
+        "y": 9,
+        "size": 582,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "078",
+      "name": "妃英理",
+      "tier": "1B",
+      "avatar": "avatar/078.webp",
+      "portrait": "portrait/078.webp",
+      "crop": {
+        "x": 175,
+        "y": 0,
+        "size": 509,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "081",
+      "name": "服部平次",
+      "tier": "1B",
+      "avatar": "avatar/081.webp",
+      "portrait": "portrait/081.webp",
+      "crop": {
+        "x": 229,
+        "y": 9,
+        "size": 484,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "085",
+      "name": "远山和叶",
+      "tier": "1B",
+      "avatar": "avatar/085.webp",
+      "portrait": "portrait/085.webp",
+      "crop": {
+        "x": 194,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "097",
+      "name": "中森青子",
+      "tier": "1B",
+      "avatar": "avatar/097.webp",
+      "portrait": "portrait/097.webp",
+      "crop": {
+        "x": 143,
+        "y": 3,
+        "size": 548,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "103",
+      "name": "铃木园子",
+      "tier": "1B",
+      "avatar": "avatar/103.webp",
+      "portrait": "portrait/103.webp",
+      "crop": {
+        "x": 186,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "133",
+      "name": "世良真纯",
+      "tier": "1B",
+      "avatar": "avatar/133.webp",
+      "portrait": "portrait/133.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "194",
+      "name": "京极真",
+      "tier": "1B",
+      "avatar": "avatar/194.webp",
+      "portrait": "portrait/194.webp",
+      "crop": {
+        "x": 180,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "244",
+      "name": "羽田秀吉",
+      "tier": "1B",
+      "avatar": "avatar/244.webp",
+      "portrait": "portrait/244.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "254",
+      "name": "茱蒂·斯泰琳",
+      "tier": "1B",
+      "avatar": "avatar/254.webp",
+      "portrait": "portrait/254.webp",
+      "crop": {
+        "x": 154,
+        "y": 5,
+        "size": 530,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "002",
+      "name": "阿笠博士",
+      "tier": "2A",
+      "avatar": "avatar/002.webp",
+      "portrait": "portrait/002.webp",
+      "crop": {
+        "x": 182,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "024",
+      "name": "朗姆",
+      "tier": "2A",
+      "avatar": "avatar/024.webp",
+      "portrait": "portrait/024.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "028",
+      "name": "琴酒",
+      "tier": "2A",
+      "avatar": "avatar/028.webp",
+      "portrait": "portrait/028.webp",
+      "crop": {
+        "x": 186,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "041",
+      "name": "白鸟任三郎",
+      "tier": "2A",
+      "avatar": "avatar/041.webp",
+      "portrait": "portrait/041.webp",
+      "crop": {
+        "x": 186,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "049",
+      "name": "横沟重悟",
+      "tier": "2A",
+      "avatar": "avatar/049.webp",
+      "portrait": "portrait/049.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "054",
+      "name": "千叶和伸",
+      "tier": "2A",
+      "avatar": "avatar/054.webp",
+      "portrait": "portrait/054.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "055",
+      "name": "萩原千速",
+      "tier": "2A",
+      "avatar": "avatar/055.webp",
+      "portrait": "portrait/055.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "057",
+      "name": "三池苗子",
+      "tier": "2A",
+      "avatar": "avatar/057.webp",
+      "portrait": "portrait/057.webp",
+      "crop": {
+        "x": 180,
+        "y": 0,
+        "size": 475,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "072",
+      "name": "诸伏高明",
+      "tier": "2A",
+      "avatar": "avatar/072.webp",
+      "portrait": "portrait/072.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "077",
+      "name": "白马探",
+      "tier": "2A",
+      "avatar": "avatar/077.webp",
+      "portrait": "portrait/077.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "082",
+      "name": "工藤优作",
+      "tier": "2A",
+      "avatar": "avatar/082.webp",
+      "portrait": "portrait/082.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "083",
+      "name": "工藤有希子",
+      "tier": "2A",
+      "avatar": "avatar/083.webp",
+      "portrait": "portrait/083.webp",
+      "crop": {
+        "x": 205,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "132",
+      "name": "世良玛丽",
+      "tier": "2A",
+      "avatar": "avatar/132.webp",
+      "portrait": "portrait/132.webp",
+      "crop": {
+        "x": 103,
+        "y": 0,
+        "size": 633,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "136",
+      "name": "小林澄子",
+      "tier": "2A",
+      "avatar": "avatar/136.webp",
+      "portrait": "portrait/136.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "164",
+      "name": "大冈红叶",
+      "tier": "2A",
+      "avatar": "avatar/164.webp",
+      "portrait": "portrait/164.webp",
+      "crop": {
+        "x": 163,
+        "y": 24,
+        "size": 545,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "182",
+      "name": "黑田兵卫",
+      "tier": "2A",
+      "avatar": "avatar/182.webp",
+      "portrait": "portrait/182.webp",
+      "crop": {
+        "x": 203,
+        "y": 15,
+        "size": 417,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "213",
+      "name": "若狭留美",
+      "tier": "2A",
+      "avatar": "avatar/213.webp",
+      "portrait": "portrait/213.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "236",
+      "name": "胁田兼则",
+      "tier": "2A",
+      "avatar": "avatar/236.webp",
+      "portrait": "portrait/236.webp",
+      "crop": {
+        "x": 197,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "010",
+      "name": "小岛元太",
+      "tier": "2B",
+      "avatar": "avatar/010.webp",
+      "portrait": "portrait/010.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "011",
+      "name": "圆谷光彦",
+      "tier": "2B",
+      "avatar": "avatar/011.webp",
+      "portrait": "portrait/011.webp",
+      "crop": {
+        "x": 150,
+        "y": 26,
+        "size": 560,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "016",
+      "name": "伏特加",
+      "tier": "2B",
+      "avatar": "avatar/016.webp",
+      "portrait": "portrait/016.webp",
+      "crop": {
+        "x": 186,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "020",
+      "name": "基安蒂",
+      "tier": "2B",
+      "avatar": "avatar/020.webp",
+      "portrait": "portrait/020.webp",
+      "crop": {
+        "x": 210,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "022",
+      "name": "科恩",
+      "tier": "2B",
+      "avatar": "avatar/022.webp",
+      "portrait": "portrait/022.webp",
+      "crop": {
+        "x": 190,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "031",
+      "name": "安德雷·卡迈尔",
+      "tier": "2B",
+      "avatar": "avatar/031.webp",
+      "portrait": "portrait/031.webp",
+      "crop": {
+        "x": 188,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "035",
+      "name": "风见裕也",
+      "tier": "2B",
+      "avatar": "avatar/035.webp",
+      "portrait": "portrait/035.webp",
+      "crop": {
+        "x": 184,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "039",
+      "name": "伊织无我",
+      "tier": "2B",
+      "avatar": "avatar/039.webp",
+      "portrait": "portrait/039.webp",
+      "crop": {
+        "x": 184,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "040",
+      "name": "詹姆斯·布莱克",
+      "tier": "2B",
+      "avatar": "avatar/040.webp",
+      "portrait": "portrait/040.webp",
+      "crop": {
+        "x": 192,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "042",
+      "name": "茶木神太郎",
+      "tier": "2B",
+      "avatar": "avatar/042.webp",
+      "portrait": "portrait/042.webp",
+      "crop": {
+        "x": 188,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "048",
+      "name": "横沟参悟",
+      "tier": "2B",
+      "avatar": "avatar/048.webp",
+      "portrait": "portrait/048.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "050",
+      "name": "绫小路文麿",
+      "tier": "2B",
+      "avatar": "avatar/050.webp",
+      "portrait": "portrait/050.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "052",
+      "name": "目暮十三",
+      "tier": "2B",
+      "avatar": "avatar/052.webp",
+      "portrait": "portrait/052.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "058",
+      "name": "山村操",
+      "tier": "2B",
+      "avatar": "avatar/058.webp",
+      "portrait": "portrait/058.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "061",
+      "name": "松本清长",
+      "tier": "2B",
+      "avatar": "avatar/061.webp",
+      "portrait": "portrait/061.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "071",
+      "name": "中森银三",
+      "tier": "2B",
+      "avatar": "avatar/071.webp",
+      "portrait": "portrait/071.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "079",
+      "name": "服部静华",
+      "tier": "2B",
+      "avatar": "avatar/079.webp",
+      "portrait": "portrait/079.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "080",
+      "name": "服部平藏",
+      "tier": "2B",
+      "avatar": "avatar/080.webp",
+      "portrait": "portrait/080.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "086",
+      "name": "远山银司郎",
+      "tier": "2B",
+      "avatar": "avatar/086.webp",
+      "portrait": "portrait/086.webp",
+      "crop": {
+        "x": 192,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "093",
+      "name": "寺井黄之助",
+      "tier": "2B",
+      "avatar": "avatar/093.webp",
+      "portrait": "portrait/093.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "094",
+      "name": "小泉红子",
+      "tier": "2B",
+      "avatar": "avatar/094.webp",
+      "portrait": "portrait/094.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "099",
+      "name": "铃木次郎吉",
+      "tier": "2B",
+      "avatar": "avatar/099.webp",
+      "portrait": "portrait/099.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "105",
+      "name": "比护隆佑",
+      "tier": "2B",
+      "avatar": "avatar/105.webp",
+      "portrait": "portrait/105.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "107",
+      "name": "冲野洋子",
+      "tier": "2B",
+      "avatar": "avatar/107.webp",
+      "portrait": "portrait/107.webp",
+      "crop": {
+        "x": 184,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "111",
+      "name": "栗山绿",
+      "tier": "2B",
+      "avatar": "avatar/111.webp",
+      "portrait": "portrait/111.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 460,
+        "confirmed": true,
+        "modified": false
+      }
+    },
+    {
+      "id": "112",
+      "name": "米原樱子",
+      "tier": "2B",
+      "avatar": "avatar/112.webp",
+      "portrait": "portrait/112.webp",
+      "crop": {
+        "x": 171,
+        "y": 57,
+        "size": 500,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "119",
+      "name": "新出智明",
+      "tier": "2B",
+      "avatar": "avatar/119.webp",
+      "portrait": "portrait/119.webp",
+      "crop": {
+        "x": 203,
+        "y": 11,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "166",
+      "name": "大泷悟郎",
+      "tier": "2B",
+      "avatar": "avatar/166.webp",
+      "portrait": "portrait/166.webp",
+      "crop": {
+        "x": 184,
+        "y": 0,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "190",
+      "name": "榎本梓",
+      "tier": "2B",
+      "avatar": "avatar/190.webp",
+      "portrait": "portrait/190.webp",
+      "crop": {
+        "x": 186,
+        "y": 24,
+        "size": 518,
+        "confirmed": true,
+        "modified": true
+      }
+    },
+    {
+      "id": "258",
+      "name": "冲田总司",
+      "tier": "2B",
+      "avatar": "avatar/258.webp",
+      "portrait": "portrait/258.webp",
+      "crop": {
+        "x": 212,
+        "y": 26,
+        "size": 460,
+        "confirmed": true,
+        "modified": true
+      }
+    }
+  ]
+}
